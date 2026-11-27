@@ -1,0 +1,25 @@
+date,type,category,amount,description
+2026-01-02,Income,Salary,45000,Monthly salary
+2026-01-03,Expense,Food,850,Groceries
+2026-01-05,Expense,Travel,420,Metro and bus
+2026-01-07,Expense,Bills,1800,Electricity
+2026-01-10,Expense,Shopping,2400,Clothing
+2026-01-12,Expense,Food,620,Restaurant
+2026-01-15,Income,Freelance,5000,Small freelance task
+2026-01-17,Expense,Education,1500,Course materials
+2026-01-20,Expense,Health,700,Medicines
+2026-02-02,Income,Salary,45000,Monthly salary
+2026-02-04,Expense,Food,2100,Groceries and dining
+2026-02-06,Expense,Travel,950,Train ticket
+2026-02-09,Expense,Bills,1900,Internet and electricity
+2026-02-11,Expense,Entertainment,1200,Movie and outing
+2026-02-14,Expense,Shopping,3500,Online purchase
+2026-02-18,Income,Freelance,3500,Freelance work
+2026-02-21,Expense,Education,900,Books
+2026-03-02,Income,Salary,45000,Monthly salary
+2026-03-04,Expense,Food,2600,Groceries
+2026-03-08,Expense,Travel,700,Commute
+2026-03-10,Expense,Bills,2100,Utilities
+2026-03-13,Expense,Shopping,1800,Essentials
+2026-03-16,Expense,Health,1100,Health check
+2026-03-20,Income,Freelance,4500,Freelance work
